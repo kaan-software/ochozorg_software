@@ -1,0 +1,56 @@
+OCHO ZORG — PORTAAL
+==================
+
+STARTEN OP WINDOWS
+1. Pak dit archief volledig uit.
+2. Zorg dat Python 3.10 of nieuwer geïnstalleerd is.
+3. Dubbelklik op START_OCHO_WINDOWS.bat.
+4. Open http://127.0.0.1:8765 in uw browser.
+
+BESTANDEN
+- app.py                  Python-server, toegangscontrole, database en API
+- index.html              Website
+- assets/                 Logo en huisstijlbestanden
+- documentatie/           Installatie, testplan, resultaten, technische toelichting, accounts
+- tests/                  Geautomatiseerde tests
+- voorbeelden/            Voorbeeld-PDF voor de lokale initiële dataset
+- .github/workflows/      Automatische testcontrole
+
+TESTEN
+Open een terminal in deze map en voer uit:
+  python -m unittest discover -s tests -p "test_*.py" -v
+
+GEBRUIKERSACCOUNTS
+Zie documentatie/INLOGGEGEVENS_DEMO.txt.
+
+GEGEVENSOPSLAG
+De database wordt automatisch aangemaakt in deze map als demo_v03.sqlite3.
+
+VEILIGHEID EN BEPERKINGEN
+Dit is een ontwikkelprototype; niet geschikt voor werkelijke patiëntgegevens
+of openbare hosting. Gebruik uitsluitend synthetische gegevens. Zie
+documentatie/TECHNISCH_ONTWERP.md voor verdere beperkingen.
+
+NIEUW IN V0.7: BESCHIKBAARHEIDSAGENDA
+- Interactieve weekagenda, 15-minutenraster (08:00–20:00)
+- Selecteren van tijdstip en duur (30/45/60 minuten)
+- Eigen lijst aan de rechterkant met aanpasbare tijdslottitels
+- Dubbelklik op een titel of gebruik Bewerken om het tijdslot aan te passen
+- Vergrendeling van datum en duur voor geboekte afspraken
+- Details: documentatie/BESCHIKBAARHEIDSAGENDA_V07.md
+
+NIEUW IN V0.8
+- Agenda: sleep met de muis over meerdere kwartieren om in een keer
+  beschikbaarheid toe te voegen. Een selectie van 30, 45 of 60 minuten wordt
+  een tijdslot; een langere selectie wordt (na bevestiging) opgedeeld in
+  tijdsloten van de gekozen duur.
+- Agenda: sleep een bestaand, niet geboekt tijdslot naar een ander moment om
+  het te verplaatsen. Geboekte afspraken blijven vergrendeld.
+- Op een aanraakscherm blijft de klikbediening werken (geen slepen, zodat
+  scrollen normaal werkt).
+- Wachttijden (ICT-beheerder): het portaal berekent per specialisatie een
+  voorstel voor de wachttijd tot intake. De beheerder controleert het voorstel
+  en stelt de wachttijd zelf vast. Er wordt niets automatisch gepubliceerd.
+- Opgelost: tabellen zijn op een smal scherm horizontaal scrollbaar.
+- Opgelost: uitloggen werkt ook als er geen JSON-body wordt meegestuurd.
+- Details: documentatie/WACHTTIJDEN_V08.md en TESTRESULTATEN_V08.txt

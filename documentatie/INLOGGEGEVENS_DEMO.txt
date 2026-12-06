@@ -1,0 +1,46 @@
+OCHO ZORG - DEMO INLOGGEGEVENS (ONTWIKKELACCOUNTS)
+===================================================
+ALLE GEGEVENS ZIJN FICTIEF. NOOIT GEBRUIKEN VOOR ECHTE ZORGGEGEVENS.
+
+Start de app met START_OCHO_WINDOWS.bat en open http://127.0.0.1:8765
+
+1. ICT-ADMINISTRATOR
+   E-mail:         admin@ocho.test
+   Gebruikersnaam: admin
+   Wachtwoord:     OchoDemo!Admin2026
+   Rechten:        alle fictieve cliënten, behandelaren, matching,
+                   gebruikers aanmaken, status aanpassen en activiteitenlog.
+
+2. BEHANDELAAR
+   E-mail:         sara@ocho.test
+   Gebruikersnaam: sara
+   Wachtwoord:     OchoDemo!Therapeut2026
+   Profiel:        Dr. Sara Demir
+   Rechten:        eigen patiënten, agenda, beschikbaarheid, notities, PDF,
+                   eigen behandelaarprofiel bekijken, wachtwoord wijzigen.
+
+3. PATIËNT / CLIËNT
+   E-mail:         patient001@ocho.test
+   Gebruikersnaam: patient001
+   Wachtwoord:     OchoDemo!Patient2026
+   Profiel:        Demo Cliënt 001
+   Rechten:        eigen afspraken, documenten en profiel bekijken,
+                   eigen wachtwoord wijzigen.
+
+NIEUWE GEBRUIKERS AANMAKEN
+- Log in als admin.
+- Open 'Gebruikersbeheer'.
+- Kies de rol, naam, e-mail, gebruikersnaam en een wachtwoord van minimaal 12 tekens.
+- Voor patiënten en behandelaren: maak eerst hun profiel aan onder
+  'Cliënten' of 'Behandelaren' en selecteer dat profiel bij het account.
+- Het nieuwe wachtwoord is alleen bij aanmaak zichtbaar: noteer het zelf.
+- Een profiel kan aan maximaal één inlogaccount gekoppeld zijn.
+
+LET OP
+- Dit bestand bevat expres DEMO-wachtwoorden; niet geschikt voor productie.
+- Wachtwoorden in de database zijn met PBKDF2 gehasht, niet in leesbare tekst.
+- Als je een wachtwoord in de app wijzigt, verandert dit tekstbestand niet.
+- Bij de eerste start worden standaardaccounts aangemaakt als de database
+  nog geen accounts bevat. Om volledig opnieuw te beginnen: stop de server,
+  verwijder demo_v03.sqlite3 en start opnieuw. Daarmee verdwijnen ALLE
+  nieuwe demo-accounts, profielen en mutaties.

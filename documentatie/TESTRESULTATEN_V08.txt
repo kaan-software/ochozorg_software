@@ -1,0 +1,21 @@
+Ocho Zorg Portaal v0.8 — automatische regressiecontrole
+15 unittest-testcases uitgevoerd, 15 geslaagd (python -m unittest discover -s tests -p "test_*.py").
+
+Nieuw getest:
+- uitloggen zonder JSON-body geeft 200 en beëindigt de sessie (test_integration.test_06)
+- wachttijdvoorstel alleen voor ICT-beheerder; behandelaar en patiënt krijgen HTTP 403 (test_portals.test_08)
+- voorstel volgt de rekenregel (wachtend / vrije tijdsloten per week, naar boven afgerond) en verandert mee met nieuwe tijdsloten
+- voorstel wordt niet automatisch vastgesteld; pas na POST /api/wait-time door de beheerder
+- ongeldige invoer wordt geweigerd: 105 weken en tekst "3" (HTTP 400), onbekende specialisatie (HTTP 404)
+- vastgestelde waarde mag afwijken van het voorstel; beide worden opgeslagen met gebruiker
+- zonder vrije tijdsloten geen voorstel, wel handmatige vaststelling mogelijk (test_portals.test_09)
+
+Browsercontrole (Chromium, headless, lokaal):
+- slepen 09:00–11:00 met duur 60 minuten: bevestiging gevraagd, 2 tijdsloten aangemaakt
+- niet-geboekt tijdslot verplaatst van donderdag 09:00 naar vrijdag 09:30
+- enkele klik op een vrij kwartier opent nog steeds het dialoogvenster
+- wachttijdenscherm toont voorstel, onderbouwing en historie; vaststellen met afwijkende waarde vraagt bevestiging
+- 390 px breed: cliëntentabel scrollt binnen het blok, de pagina zelf schuift niet horizontaal
+- geen JavaScript-fouten in de console
+
+Niet getest: aanraakschermen (bewust alleen klikbediening), meerdere gelijktijdige gebruikers.

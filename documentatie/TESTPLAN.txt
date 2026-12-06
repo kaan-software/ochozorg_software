@@ -1,0 +1,21 @@
+OCHO ZORG - VOORGESTELDE ACCEPTATIETESTS (NIET ALS UITGEVOERD CLAIMEN)
+==================================================================
+T01: Admin logt in met admin@ocho.test + demo-wachtwoord -> dashboard.
+T02: Admin logt uit -> /api/state geeft HTTP 401.
+T03: Behandelaar logt in -> ziet alleen Demo Cliënt 001.
+T04: Behandelaar probeert POST /api/users -> HTTP 403.
+T05: Patiënt logt in -> ziet alleen eigen profiel, geen gebruikersbeheer.
+T06: Patiënt probeert POST /api/clients -> HTTP 403.
+T07: Admin maakt fictieve cliënt en behandelaar aan -> opslag na herstart.
+T08: Admin koppelt passende behandelaar -> status Gekoppeld.
+T09: Admin probeert mismatch taal/specialisatie -> foutmelding.
+T10: Admin maakt nieuwe patiëntaccount aan gekoppeld aan vrije cliënt.
+T11: Account met dubbele e-mail / gekoppeld profiel -> foutmelding.
+T12: Fout wachtwoord -> HTTP 401.
+T13: Wachtwoord wijzigen -> oud wachtwoord niet meer geldig.
+T14: Activiteitenlog toont login en beheermutaties.
+T15: Herstart -> accounts en profielen blijven in SQLite aanwezig.
+T16: Schermgrootte mobiel -> formulieren en navigatie bruikbaar.
+
+Documenteer voor je stage: datum, testdata, stappen, verwacht resultaat,
+werkelijk resultaat, bewijs (screenshot), eventuele afwijking en hertest.

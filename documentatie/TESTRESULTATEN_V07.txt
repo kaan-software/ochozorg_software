@@ -1,0 +1,13 @@
+Ocho Zorg Portaal v0.7 — automatische regressiecontrole
+12 unittest-testcases uitgevoerd, 12 geslaagd.
+Nieuw getest:
+- standaardtitel op basis van geselecteerde duur
+- wijzigen van titel (eigen behandelaar)
+- patiënt mag geen tijdsloten wijzigen (HTTP 403)
+- eenmaal geboekte afspraken kunnen qua tijd en duur niet worden gewijzigd (HTTP 409)
+- titel van geboekt tijdslot blijft wijzigbaar
+- overlappende tijdsloten worden afgewezen (HTTP 409)
+- direct aansluitende tijdsloten blijven toegestaan
+
+Frontend-JavaScript is apart met Node.js `--check` op syntax gecontroleerd.
+Geen volledige geautomatiseerde browsertest of productiebeveiligingsaudit uitgevoerd.

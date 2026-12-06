@@ -1,0 +1,21 @@
+OCHO ZORG v0.5 — TECHNISCH TESTVERSLAG
+Datum: 12 november 2026
+Testcommando: python -m unittest -q test_integration test_portals
+Uitkomst: 10 tests uitgevoerd, 10 OK.
+
+Gecontroleerd:
+- Ongeautoriseerde toegang wordt geweigerd.
+- Registratie, match, dubbele-afspraakcheck en gewijzigde registratie.
+- Rollen kunnen geen beheerdersfuncties uitvoeren.
+- Patiënt ziet uitsluitend eigen cliëntprofiel.
+- Uitloggen beëindigt sessie.
+- Gedeelde en interne notities/PDF's zijn gescheiden.
+- Eigen PDF downloaden; interne PDF niet voor patiënt beschikbaar.
+- Tijdslot publiceren, boeken, dubbel boeken blokkeren, geboekt slot verwijderen blokkeren.
+- Behandelaar mag geen dossier van andere behandelaren aanpassen.
+- Notitie koppelen aan juiste afspraak; onjuiste afspraak wordt geweigerd.
+
+Niet aangetoond:
+- Volledige browser-UI end-to-end-run (browserlokale toegang is in deze omgeving geblokkeerd).
+- Productiepenetratietest, security-audit, schaalbaarheid, externe stakeholderacceptatie.
+- Realistische kalender-/timezone- en overlappende duur-validatie.
