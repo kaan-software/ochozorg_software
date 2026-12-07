@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35967164/README.md)
 # Ocho Zorg Portaal (v0.8)
 
 Prototype van een webportaal voor cliëntregistratie en behandelarenmatching voor Ocho Zorg B.V., gemaakt tijdens de stage HBO-ICT Software Engineering (NHL Stenden).
